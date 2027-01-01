@@ -1,0 +1,27 @@
+module Quickshell.UI
+
+singleton Theme 1.0 Theme.qml
+
+M3DarkPalette 1.0 palettes/M3Dark.qml
+BoxyDarkPalette 1.0 palettes/BoxyDark.qml
+
+M3ExpressiveStyle 1.0 styles/M3Expressive.qml
+BoxyStyle 1.0 styles/Boxy.qml
+
+M3ExpressiveMotion 1.0 motions/M3Expressive.qml
+StandardMotion 1.0 motions/Standard.qml
+NoMotion 1.0 motions/None.qml
+
+UIButton 1.0 components/UIButton.qml
+UIIconButton 1.0 components/UIIconButton.qml
+UITextField 1.0 components/UITextField.qml
+UISwitch 1.0 components/UISwitch.qml
+UICheckbox 1.0 components/UICheckbox.qml
+UISlider 1.0 components/UISlider.qml
+UITab 1.0 components/UITab.qml
+UITabBar 1.0 components/UITabBar.qml
+UICard 1.0 components/UICard.qml
+UIDivider 1.0 components/UIDivider.qml
+UIBadge 1.0 components/UIBadge.qml
+UILabel 1.0 components/UILabel.qml
+UIProgressBar 1.0 components/UIProgressBar.qml
