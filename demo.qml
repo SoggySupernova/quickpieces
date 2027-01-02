@@ -5,7 +5,7 @@ import QtQuick
 FloatingWindow {
     id: root
 
-    width: 1050
+    width: 1250
     height: 1000
 
     color: Theme.palette.background
